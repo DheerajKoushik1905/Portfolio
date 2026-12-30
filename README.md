@@ -25,5 +25,4 @@ I'm a first-year B.Tech student specializing in **Artificial Intelligence & Mach
 
 ## Contact
 - **GitHub:** [@DheerajKoushik1905](https://github.com/DheerajKoushik1905)
-- **LinkedIn:** *[Add your LinkedIn URL here]*
-- **Email:** *[Add your email here]*
+
